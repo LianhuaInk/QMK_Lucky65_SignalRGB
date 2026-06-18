@@ -28,3 +28,6 @@
 [submodule "keyboards/multimode"]
 	path = keyboards/multimode
 	url = ssh://git@support.glorz.top:61322/WestBerryTech/multimode.git
+[submodule "modules/signalrgb"]
+	path = modules/signalrgb
+	url = https://github.com/SRGBmods/QMK_Community_Module
